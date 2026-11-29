@@ -18,3 +18,9 @@ yolo11n.pt
 /output/
 /yolo26n-seg.pt
 /yolo26n.pt
+/dataset_ocr/images/
+/dataset_ocr/paddle_dataset/images/
+/dataset_ocr/crops_raw/
+/dataset_ocr/crops_pre/
+/dataset_ocr/paddle_dataset/train.txt
+/dataset_ocr/paddle_dataset/val.txt
